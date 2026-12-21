@@ -1,0 +1,13 @@
+.git
+.venv
+out
+test_photos_raw
+raw
+samples
+real
+docs
+tools
+tests
+src/web
+**/__pycache__
+*.egg-info

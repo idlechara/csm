@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csm"
+version = "1.0.0"
+description = "CSM (Comb Shrinkage Mains): remove LED / mains flicker banding from electronic-shutter photos"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "rawpy", "tifffile", "opencv-python-headless"]
+
+[project.optional-dependencies]
+gui = ["PySide6>=6.9", "matplotlib>=3.8"]
+dng = ["pidng"]
+gpu = ["cupy-cuda13x[ctk]"]
+dev = ["scikit-image", "matplotlib"]
+
+[project.scripts]
+csm = "csm.cli:main"
+csm-gui = "csm_gui.app:main"
+csm-probe = "csm.probe:main"
+
+[tool.setuptools]
+package-dir = { "csm" = "src/engine", "csm_gui" = "src/gui" }
+packages = ["csm", "csm_gui"]
+
+[tool.setuptools.package-data]
+csm = ["cameras.json"]

@@ -1,0 +1,31 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+
+# data and outputs (large / regenerable)
+out/
+test_photos_raw/
+raw/
+samples/
+real/
+*.npy
+*.npz
+*.tif
+*.tiff
+*.ARW
+*.arw
+*.dng
+csm_report.json
+.csm/
+
+# browser app build artifacts
+src/web/node_modules/
+src/web/dist/
+src/web/test/data/
+
+# local agent / editor state
+.claude/
+CLAUDE.md

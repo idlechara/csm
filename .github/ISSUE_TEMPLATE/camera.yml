@@ -1,0 +1,24 @@
+name: Camera or configuration
+description: Banding from another camera, mains frequency (60 Hz) or light
+labels: [camera]
+body:
+  - type: input
+    id: camera
+    attributes: {label: Camera model and shutter mode, placeholder: "e.g. Sony A7 IV, electronic shutter, 14-bit"}
+    validations: {required: true}
+  - type: dropdown
+    id: mains
+    attributes: {label: Mains frequency where the photos were taken, options: ["50 Hz", "60 Hz", "unknown"]}
+    validations: {required: true}
+  - type: textarea
+    id: probe
+    attributes:
+      label: csm-probe report
+      description: Attach csm_probe.json (`csm-probe photos/ -o csm_probe.json --anonymize`), or paste its printed summary.
+    validations: {required: true}
+  - type: textarea
+    id: result
+    attributes: {label: What happened, description: "Did csm see the banding? How did the result look? Light type if known (LED wall, tungsten on dimmers, ...)."}
+  - type: input
+    id: raws
+    attributes: {label: Link to 1-2 RAW files (optional), description: "Say whether they may be added to the test set."}

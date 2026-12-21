@@ -1,0 +1,17 @@
+name: Bad result
+description: Banding left, damage, or a clean photo modified
+labels: [result]
+body:
+  - type: textarea
+    id: what
+    attributes: {label: What is wrong, description: "Attach the _csm.jpg and _csm_map.jpg (or a screenshot of before / after)."}
+    validations: {required: true}
+  - type: textarea
+    id: output
+    attributes: {label: csm output, description: "The BANDED / clean line(s) printed by csm, and the command you ran.", render: text}
+  - type: input
+    id: camera
+    attributes: {label: Camera, mains frequency, shutter speed}
+  - type: input
+    id: raw
+    attributes: {label: Link to the RAW (optional, helps a lot)}

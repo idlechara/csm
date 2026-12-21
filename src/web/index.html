@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSM: flicker banding removal</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <header>
+    <h1>CSM</h1>
+    <p class="sub">Removes mains-flicker banding (100 Hz venue lights, electronic shutter) from Sony A6700 RAW files.
+      Everything runs locally in your browser; nothing is uploaded.</p>
+  </header>
+
+  <main>
+    <section id="drop" class="drop">
+      <input type="file" id="file" accept=".arw,.ARW,.dng,.DNG,.nef,.cr2,.cr3,.raf,.rw2,.orf" hidden>
+      <p><strong>Drop a RAW file here</strong> or <button id="pick" type="button">choose a file</button></p>
+      <p class="hint">Tested on Sony A6700 ARWs (electronic shutter). Other cameras: set the flicker period below.</p>
+    </section>
+
+    <details id="settings">
+      <summary>Settings</summary>
+      <label>Flicker period (sensor rows)
+        <input type="number" id="period" value="645" min="200" max="2000" step="0.5">
+      </label>
+      <div class="presets">
+        <button type="button" data-p="645">A6700, 50 Hz mains (645)</button>
+        <button type="button" data-p="537">A6700, 60 Hz mains (~537)</button>
+      </div>
+      <p class="hint">Period = sensor readout time x 2 x mains frequency. The A6700 full-resolution electronic
+        shutter reads ~4168 rows in ~65 ms, so 100 Hz flicker repeats every ~645 rows.</p>
+      <label><input type="checkbox" id="mt" checked> Use all CPU cores</label>
+    </details>
+
+    <section id="status" hidden>
+      <div class="row"><span id="stage">starting</span><span id="pct"></span></div>
+      <progress id="prog" max="1" value="0"></progress>
+      <p id="fileinfo" class="hint"></p>
+    </section>
+
+    <section id="result" hidden>
+      <div id="summary"></div>
+      <div class="toolbar">
+        <label>View
+          <select id="view">
+            <option value="compare">before | after (drag)</option>
+            <option value="after">after</option>
+            <option value="before">before</option>
+            <option value="map">correction map</option>
+          </select>
+        </label>
+        <label>Zoom
+          <select id="zoom">
+            <option value="fit">fit</option>
+            <option value="1">50% (half-res 1:1)</option>
+            <option value="2">100%</option>
+          </select>
+        </label>
+        <button id="dl-dng" type="button">Download corrected DNG</button>
+        <button id="dl-jpg" type="button">Download preview JPEG</button>
+      </div>
+      <div id="viewer"><canvas id="canvas"></canvas></div>
+      <p class="hint">Preview: half resolution, quick demosaic, camera white balance. The DNG keeps the full
+        corrected RAW mosaic for your RAW editor (no EXIF / lens data copied).</p>
+    </section>
+
+    <section id="error" hidden></section>
+  </main>
+
+  <footer>
+    <p>Method: a comb of 16 harmonics locked to the mains period, one waveform per column strip and row window,
+      estimated from smooth lit surfaces and shrunk against a measured scene/noise floor. Port of
+      <code>src/engine/mains.py</code>; see <code>docs/method.md</code> in the repository.</p>
+  </footer>
+  <script type="module" src="/src/app.js"></script>
+</body>
+</html>

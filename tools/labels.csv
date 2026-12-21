@@ -1,0 +1,9 @@
+file,banded,x0,y0,x1,y1,cx0,cy0,cx1,cy1,period
+test_photos_raw/DSC02280.ARW,1,4640,0,6240,2600,0,2800,720,4000,645
+test_photos_raw/_DSC2696.ARW,1,0,400,1920,2800,1000,3600,2200,4160,632
+test_photos_raw/File - 2026-12-13T04_16_29.067Z,1,2000,400,6240,4000,0,3800,1600,4160,645
+test_photos_raw/DSC02220.ARW,0,,,,,4000,400,6000,1600,
+test_photos_raw/_DSC2708.ARW,1,1100,0,5600,2600,0,3300,800,4160,645
+test_photos_raw/_DSC1214.ARW,1,3600,0,6240,4160,0,0,1200,700,53.4
+test_photos_raw/_DSC2567.ARW,1,3000,0,6240,4160,0,0,1000,700,53.6
+test_photos_raw/DSC01849.ARW,1,,,,,,,,,645

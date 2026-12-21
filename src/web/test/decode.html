@@ -1,0 +1,23 @@
+<!doctype html><meta charset="utf-8"><title>decode test</title>
+<pre id="out">loading</pre>
+<script type="module">
+import LibRaw from 'libraw-wasm';
+const out = document.getElementById('out');
+window.runDecode = async (url) => {
+  const t0 = performance.now();
+  const buf = new Uint8Array(await (await fetch(url)).arrayBuffer());
+  const raw = new LibRaw();
+  await raw.open(buf, {});
+  const meta = await raw.metadata(true);
+  const r = await raw.rawImageData();
+  const d = r.data;
+  let s = 0; for (let i = 0; i < d.length; i += 997) s += d[i];
+  const res = { ms: performance.now() - t0, keys: Object.keys(r), raw_width: r.raw_width, raw_height: r.raw_height,
+    width: r.width, height: r.height, top: r.top_margin, left: r.left_margin, len: d.length, sample_sum: s,
+    first: Array.from(d.slice(0, 8)), color_data: meta.color_data, filters: meta.filters, cdesc: meta.cdesc, colors: meta.colors, flip: meta.flip, make: meta.camera_make, model: meta.camera_model, shutter: meta.shutter, iso: meta.iso_speed,
+    meta_keys: Object.keys(meta) };
+  out.textContent = JSON.stringify(res, null, 1);
+  return res;
+};
+out.textContent = 'ready';
+</script>

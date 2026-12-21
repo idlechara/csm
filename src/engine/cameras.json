@@ -1,0 +1,9 @@
+{
+  "_doc": "Mains flicker period per camera (sensor rows per flicker cycle at 50 Hz mains = 100 Hz flicker). Key: EXIF Model. The 60 Hz period is period_50hz * 50 / 60. Add a camera with csm-probe (see CONTRIBUTING.md).",
+  "ILCE-6700": {
+    "name": "Sony A6700",
+    "period_50hz": 645.0,
+    "readout": "full-resolution electronic shutter, ~15.5 us per row (~65 ms per frame)",
+    "evidence": "8 venue ARWs; joint peak 640-649; 645 validated (docs/validation.md)"
+  }
+}

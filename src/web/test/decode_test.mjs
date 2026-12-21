@@ -1,0 +1,20 @@
+// node test/decode_test.mjs : decode an ARW in headless Chromium through libraw-wasm (served by vite)
+import { chromium } from 'playwright';
+import { createServer } from 'vite';
+import os from 'node:os';
+const server = await createServer({ configFile: new URL('../vite.config.js', import.meta.url).pathname, root: new URL('..', import.meta.url).pathname, server: { port: 5199 } });
+await server.listen();
+const exe = `${os.homedir()}/.cache/ms-playwright/chromium-1169/chrome-linux/chrome`;
+const browser = await chromium.launch({ executablePath: exe, headless: true, args: ['--no-sandbox'] });
+const page = await browser.newPage();
+page.on('console', (m) => console.log('[page]', m.text()));
+page.on('pageerror', (e) => console.log('[pageerror]', e.message));
+await page.goto('http://localhost:5199/test/decode.html');
+await page.waitForFunction(() => document.getElementById('out').textContent === 'ready', null, { timeout: 60000 });
+const iso = await page.evaluate(() => crossOriginIsolated);
+console.log('crossOriginIsolated:', iso);
+const file = process.argv[2] || '_DSC2696.ARW';
+const res = await page.evaluate((f) => window.runDecode(`/test/data/${f}`), file);
+console.log(JSON.stringify(res, null, 1));
+await browser.close();
+await server.close();

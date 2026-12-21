@@ -1,0 +1,11 @@
+# everything (engine + GUI + DNG + tools); `pip install -e .` installs the engine only, see README
+numpy
+scipy
+rawpy
+tifffile
+opencv-python-headless
+pidng                 # DNG output
+PySide6>=6.9          # GUI
+matplotlib>=3.8       # GUI charts
+scikit-image          # tools/tests: synthetic scenes
+cupy-cuda13x[ctk]     # optional: NVIDIA GPU (CUDA 13 driver); falls back to NumPy

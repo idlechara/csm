@@ -1,0 +1,548 @@
+{
+ "_DSC2696": {
+  "banded": true,
+  "lines": [
+   {
+    "kind": "mains",
+    "period": 645.0,
+    "accepted": true,
+    "peak": 0.952,
+    "snr": 10.57
+   },
+   {
+    "kind": "global",
+    "period": 1059.5,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 8.8
+   },
+   {
+    "kind": "local",
+    "period": 528.52,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 7.6
+   },
+   {
+    "kind": "local",
+    "period": 496.48,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 5.8
+   },
+   {
+    "kind": "local",
+    "period": 174.3,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 6.0
+   },
+   {
+    "kind": "local",
+    "period": 121.81,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 6.1
+   },
+   {
+    "kind": "local",
+    "period": 79.73,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 5.9
+   },
+   {
+    "kind": "local",
+    "period": 21.86,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 1.0
+   },
+   {
+    "kind": "local",
+    "period": 13.31,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 1.9
+   },
+   {
+    "kind": "local",
+    "period": 12.48,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 7.9
+   }
+  ],
+  "seconds": 45.7,
+  "corr_mean": 344.6654885159744
+ },
+ "DSC02280": {
+  "banded": true,
+  "lines": [
+   {
+    "kind": "mains",
+    "period": 645.0,
+    "accepted": true,
+    "peak": 1.406,
+    "snr": 13.264
+   },
+   {
+    "kind": "global",
+    "period": 18.0,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 33.5
+   },
+   {
+    "kind": "local",
+    "period": 728.18,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 9.2
+   },
+   {
+    "kind": "local",
+    "period": 546.13,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 8.9
+   },
+   {
+    "kind": "local",
+    "period": 292.6,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 1.5
+   },
+   {
+    "kind": "local",
+    "period": 244.57,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 1.3
+   },
+   {
+    "kind": "local",
+    "period": 24.01,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 26.3
+   },
+   {
+    "kind": "local",
+    "period": 18.0,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 33.5
+   },
+   {
+    "kind": "local",
+    "period": 13.39,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 1.4
+   },
+   {
+    "kind": "local",
+    "period": 12.52,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 13.5
+   }
+  ],
+  "seconds": 67.2,
+  "corr_mean": 1166.3659591798844
+ },
+ "_DSC2567": {
+  "banded": true,
+  "lines": [
+   {
+    "kind": "mains",
+    "period": 640.24,
+    "accepted": true,
+    "peak": 0.154,
+    "snr": 0.916
+   },
+   {
+    "kind": "global",
+    "period": 18.0,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 12.1
+   },
+   {
+    "kind": "local",
+    "period": 383.97,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 1.0
+   },
+   {
+    "kind": "local",
+    "period": 107.08,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 7.0
+   },
+   {
+    "kind": "local",
+    "period": 26.77,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 6.6
+   },
+   {
+    "kind": "local",
+    "period": 24.01,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 9.2
+   },
+   {
+    "kind": "local",
+    "period": 18.0,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 12.1
+   },
+   {
+    "kind": "local",
+    "period": 13.8,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 1.1
+   },
+   {
+    "kind": "local",
+    "period": 12.76,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 11.4
+   }
+  ],
+  "seconds": 33.0,
+  "corr_mean": 641.8179879007137
+ },
+ "_DSC1214": {
+  "banded": true,
+  "lines": [
+   {
+    "kind": "mains",
+    "period": 643.24,
+    "accepted": true,
+    "peak": 0.768,
+    "snr": 2.538
+   },
+   {
+    "kind": "global",
+    "period": 21.71,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 8.3
+   },
+   {
+    "kind": "local",
+    "period": 474.9,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 7.5
+   },
+   {
+    "kind": "local",
+    "period": 107.92,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 1.1
+   },
+   {
+    "kind": "local",
+    "period": 51.2,
+    "accepted": true,
+    "peak": 0.184,
+    "snr": 7.8
+   },
+   {
+    "kind": "local",
+    "period": 38.42,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 7.7
+   },
+   {
+    "kind": "local",
+    "period": 25.6,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 8.0
+   },
+   {
+    "kind": "local",
+    "period": 21.33,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 8.3
+   },
+   {
+    "kind": "local",
+    "period": 13.35,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 1.6
+   },
+   {
+    "kind": "local",
+    "period": 12.52,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 6.3
+   }
+  ],
+  "seconds": 37.8,
+  "corr_mean": 1089.334503060464
+ },
+ "_DSC2708": {
+  "banded": true,
+  "lines": [
+   {
+    "kind": "mains",
+    "period": 645.0,
+    "accepted": true,
+    "peak": 0.733,
+    "snr": 40.504
+   },
+   {
+    "kind": "global",
+    "period": 1065.49,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 8.1
+   },
+   {
+    "kind": "local",
+    "period": 744.73,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 5.8
+   },
+   {
+    "kind": "local",
+    "period": 682.67,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 5.7
+   },
+   {
+    "kind": "local",
+    "period": 268.59,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 5.2
+   },
+   {
+    "kind": "local",
+    "period": 67.15,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 6.3
+   },
+   {
+    "kind": "local",
+    "period": 46.18,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 1.5
+   },
+   {
+    "kind": "local",
+    "period": 25.35,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 1.1
+   },
+   {
+    "kind": "local",
+    "period": 22.37,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 5.4
+   },
+   {
+    "kind": "local",
+    "period": 14.52,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 1.1
+   },
+   {
+    "kind": "local",
+    "period": 12.91,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 9.9
+   },
+   {
+    "kind": "local",
+    "period": 12.03,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 1.7
+   }
+  ],
+  "seconds": 58.1,
+  "corr_mean": 161.34358069454072
+ },
+ "DSC02220": {
+  "banded": true,
+  "lines": [
+   {
+    "kind": "mains",
+    "period": 645.0,
+    "accepted": true,
+    "peak": 0.607,
+    "snr": 5.971
+   },
+   {
+    "kind": "global",
+    "period": 18.0,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 56.9
+   },
+   {
+    "kind": "local",
+    "period": 712.35,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 9.3
+   },
+   {
+    "kind": "local",
+    "period": 28.44,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 7.2
+   },
+   {
+    "kind": "local",
+    "period": 25.6,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 6.5
+   },
+   {
+    "kind": "local",
+    "period": 24.01,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 43.6
+   },
+   {
+    "kind": "local",
+    "period": 21.33,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 9.6
+   },
+   {
+    "kind": "local",
+    "period": 18.0,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 56.9
+   },
+   {
+    "kind": "local",
+    "period": 14.16,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 1.1
+   },
+   {
+    "kind": "local",
+    "period": 12.91,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 4.1
+   },
+   {
+    "kind": "local",
+    "period": 12.07,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 7.4
+   }
+  ],
+  "seconds": 43.7,
+  "corr_mean": 342.99650514945955
+ },
+ "DSC01849": {
+  "banded": true,
+  "lines": [
+   {
+    "kind": "mains",
+    "period": 645.0,
+    "accepted": true,
+    "peak": 0.376,
+    "snr": 1.187
+   },
+   {
+    "kind": "global",
+    "period": 18.0,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 29.5
+   },
+   {
+    "kind": "local",
+    "period": 489.07,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 8.3
+   },
+   {
+    "kind": "local",
+    "period": 282.93,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 1.2
+   },
+   {
+    "kind": "local",
+    "period": 24.01,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 22.9
+   },
+   {
+    "kind": "local",
+    "period": 21.33,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 9.3
+   },
+   {
+    "kind": "local",
+    "period": 18.0,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 29.5
+   },
+   {
+    "kind": "local",
+    "period": 13.61,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 1.4
+   },
+   {
+    "kind": "local",
+    "period": 12.8,
+    "accepted": false,
+    "peak": 0.0,
+    "snr": 19.3
+   }
+  ],
+  "seconds": 43.1,
+  "corr_mean": 471.3170584448601
+ }
+}
